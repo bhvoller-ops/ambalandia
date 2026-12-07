@@ -7,7 +7,7 @@ This repository contains the static AMBALANDIA institutional website preview. It
 - `scripts/build_site.py` generates the pages in `dist/`.
 - `dist/` contains the deployable HTML, CSS, JavaScript, and image assets.
 - `content-confirmation.md` tracks copy, rights, editorial, contact, and launch items that still need confirmation.
-- `.openai/hosting.json` preserves the original ChatGPT Sites project configuration for the design preview.
+- `.openai/hosting.json` preserves the original ChatGPT Sites project configuration for the private design preview.
 
 ## Build locally
 
