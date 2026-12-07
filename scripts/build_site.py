@@ -61,7 +61,7 @@ PAGES = {
             {"title":"One desk, two reporting paths", "text":"Original reporting begins with evidence gathered and examined by the newsroom. Curated coverage summarizes a source’s reporting with clear attribution and a link to the original. Every item identifies what is confirmed, what is alleged, and what remains uncertain.", "cards":[("Original reporting","Report from documents, direct observation, and attributable interviews. Explain the evidence and its limits."),("Curated & verified","Summarize credible outside reporting, compare available accounts, and link readers to the original source."),("Right of reply","Give subjects a fair opportunity to respond to material allegations before publication."),("Analysis","Separate documented facts from interpretation and make the reasoning visible.")]},
             {"title":"The editorial sequence", "text":"A consistent process protects accuracy even when the news cycle is fast.", "cards":[("Acquire","Log source, originator, time, rights, and evidence."),("Examine","Check claims, names, dates, quotations, and context."),("Authorize","A human editor approves text, assets, and distribution."),("Correct & preserve","Publish corrections visibly and retain version history.")]},
             {"title":"Coverage desk", "text":"Planned coverage areas in the working specification.", "cards":[("Southern Cameroons","Developing coverage"),("Africa","Regional coverage"),("Institutions","Official notices and institutional records"),("Global","Developments with clear relevance to the readership"),("Analysis","Context and evidence-led interpretation")]},
-        ], "note":"No current news reports were supplied in the handover. The dispatch images on the home page are archive references, not presented as current reporting. Dates, sourcing, permissions, and publication status must be confirmed before they are archived."
+        ], "note":"No current news reports appear in this preview. Each report will be published only after an authorized editor approves its text, sources, assets, and publication record."
     },
     "spotlight": {
         "title":"Spotlight", "eyebrow":"Profiles · Conversations · Exploration · Discovery",
@@ -70,7 +70,7 @@ PAGES = {
         "sections":[
             {"title":"People and ideas in context", "text":"Spotlight gives readers room to understand the people, institutions, and ideas behind a story. Each feature should identify its sources, distinguish direct quotation from paraphrase, and make consent and image rights clear.", "cards":[("Profiles","People whose work illuminates a wider story."),("Conversations","Interviews with clear attribution and context."),("Exploration","Ideas, places, and cultural narratives."),("Discovery","Initiatives and records selected for their public value.")]},
             {"title":"A considered editorial record", "text":"Features can connect to related News Flash reporting, magazine editions, publications, and archival material. Sponsored features and professional services must be visibly distinguished from independent editorial work.", "cards":[]},
-        ], "note":"The supplied Spotlight visual is a creative reference. Use only after confirming image rights, factual claims, and the final approved feature artwork."
+        ], "note":"Spotlight features are published after editorial review and confirmation of contributor consent, factual claims, and image permissions."
     },
     "library": {
         "title":"Digital Library", "eyebrow":"Preserving the record · Advancing knowledge",
@@ -79,7 +79,7 @@ PAGES = {
         "sections":[
             {"title":"Find the record behind the story", "text":"Every resource should carry enough context to assess what it is, where it came from, who created it, and how it may be used. Related records help readers move from a single document to a wider documentary trail.", "cards":[("Provenance","Originator, source, date, and custody."),("Description","Title, subject, geography, language, and context."),("Rights & access","Permissions, access status, and use restrictions."),("Connections","Related records, publications, and reporting.")]},
             {"title":"A collection built with care", "text":"The library will grow as items are reviewed, described, and cleared for access. Digitization and OCR can improve discovery over time, while original masters and access conditions remain controlled.", "cards":[]},
-        ], "note":"No public collection records or rights-cleared archive inventory were included in the delivery. The vision graphic shown here is an institutional source asset, not a library item."
+        ], "note":"Library entries are presented with provenance, description, rights, and access information after they are approved for publication."
     },
     "multimedia": {
         "title":"Multimedia", "eyebrow":"Watch · Listen · Explore",
@@ -88,7 +88,7 @@ PAGES = {
         "sections":[
             {"title":"Stories across formats", "text":"Selected, approved work can travel from article to video, audio, and short-form formats. Each version should link back to its canonical record and identify its sources, contributors, credits, transcript, and rights.", "cards":[("Interviews","First-person conversations with context and consent."),("Documentaries","Evidence-led visual storytelling."),("Podcasts","Narrated reporting and cultural conversations."),("Short-form video","Concise excerpts linked to the complete record.")]},
             {"title":"A reliable media record", "text":"For every production, preserve the transcript, duration, contributors, credits, publication date, rights, and playback URL. Verify pronunciation and factual claims; identify synthetic media when used.", "cards":[]},
-        ], "note":"No licensed video or audio files, playback links, or production credits were supplied. This gateway is ready for records once those materials are approved."
+        ], "note":"Multimedia records include approved playback links, transcripts, duration, contributors, credits, publication dates, and rights details."
     },
     "cooperation": {
         "title":"Dialogue & Cooperation", "eyebrow":"Connecting institutions, ideas, and cultures across borders",
@@ -104,9 +104,9 @@ PAGES = {
         "intro":"A distinct professional identity within the AMBALANDIA website, with its own service descriptions, portfolio permissions, and inquiry route.",
         "image":"", "image_alt":"",
         "sections":[
-            {"title":"Two professional domains", "text":"Terrapromessa’s proposed service areas are described in the supplied professional register.", "cards":[("Institutional Document Architecture & Publication Structuring","Document design, publication structure, typography, and multilingual preparation."),("Commercial Pathway Facilitation","Introductions, instrument coordination, commodity support, documentation, networks, and execution support.")]},
-            {"title":"Engagement with defined scope", "text":"Each engagement should establish deliverables, timeline, responsibilities, fees, and confidentiality. Demonstrations should use authorized examples only; confidential client documents do not belong in a public portfolio.", "cards":[("Defined deliverables","Agree what will be produced and what falls outside scope."),("Clear responsibilities","Identify the parties and decision-makers."),("Documented terms","Confirm timeline, fees, and any applicable disclosures.")]},
-        ], "note":"The site must not imply bank authority, instrument issuance, guaranteed transaction outcomes, or client endorsement. Confirm all service claims, legal disclosures, portfolio permissions, and the inquiry address before publication.", "accent":"gold"
+            {"title":"A separate professional environment", "text":"Terrapromessa maintains its own approved identity, capability presentation, service narratives, and correspondence route, distinct from Ambalandia’s editorial work.", "cards":[]},
+            {"title":"Engagement with defined scope", "text":"Each engagement should establish deliverables, timeline, responsibilities, fees, and confidentiality. Demonstrations should use authorized examples only; confidential client documents do not belong in a public portfolio.", "cards":[("Defined deliverables","Agree what will be produced and what falls outside scope."),("Clear responsibilities","Identify the parties and decision-makers."),("Documented terms","Confirm timeline, fees, and applicable disclosures.")]},
+        ], "note":"Approved definitive service wording, capability visuals, the official seal, legal disclosures, portfolio permissions, and the inquiry route are required before this environment is published.", "accent":"gold"
     },
     "contact": {
         "title":"Contact AMBALANDIA", "eyebrow":"Institutional · Editorial · Professional inquiries",
