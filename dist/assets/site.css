@@ -29,3 +29,58 @@
 .abstract-caption{max-width:100%;margin:0;text-align:center;font:700 .72rem/1.5 var(--sans);letter-spacing:.18em;text-transform:uppercase}
 .professional-band{grid-template-columns:1.1fr .9fr}
 @media(max-width:760px){.utility{padding:6px 17px;font-size:.48rem}.utility-right{font-size:inherit}.footer-brand-logo{width:100px;max-height:58px}.cooperation-band{grid-template-columns:1fr}.cooperation-emblem{width:125px;justify-self:center}.cooperation-aside{grid-column:1}.professional-band{grid-template-columns:1fr}}
+
+
+/* Final identity and section refinements from the 7 December design directives */
+.header-main{min-height:122px}
+.brand{width:178px;justify-content:flex-start;gap:0}
+.brand img{width:154px;height:102px;object-fit:contain}
+.footer-brand-logo{width:66px;height:66px;max-height:66px;object-fit:contain;flex:none}
+.cooperation-emblem{width:116px;height:112px;max-height:112px;object-fit:contain}
+.hero-footnote{max-width:620px;flex-wrap:wrap;row-gap:8px}
+.hero-footnote>span:last-child{line-height:1.7}
+.orbit-one{left:14%;top:10%}
+.orbit-two{right:0;top:28%;bottom:auto;max-width:110px;text-align:right}
+.orbit-three{left:0;top:48%}
+.orbit-four{right:9%;bottom:11%}
+.newsroom-side{padding-top:0}
+.newsroom-side .principle{padding:13px 0}
+.professional-band.terrapromessa-preview{background:linear-gradient(112deg,#071a34,#102b4d 58%,#152f52);border-top:1px solid rgba(218,185,104,.45);border-bottom:1px solid rgba(218,185,104,.2);color:#fff}
+.professional-band.terrapromessa-preview .section-kicker,.professional-band.terrapromessa-preview .eyebrow{color:#e6c86e}
+.professional-band.terrapromessa-preview .section-kicker>span:first-child{border-color:rgba(230,200,110,.7);color:#e6c86e;background:rgba(255,255,255,.04)}
+.professional-band.terrapromessa-preview h2{color:#fff}
+.professional-band.terrapromessa-preview p{color:#d8e3ef}
+.professional-band.terrapromessa-preview .professional-note{border-left-color:rgba(230,200,110,.55)}
+.professional-band.terrapromessa-preview .terrapromessa-link{color:#f0d27c}
+#main.terrapromessa-site .inner-hero.gold{background:radial-gradient(ellipse at 80% 45%,rgba(198,164,83,.26),transparent 37%),linear-gradient(110deg,#071a34,#102b4d 60%,#17365c)}
+#main.terrapromessa-site .inner-hero.gold .eyebrow.light{color:#edcf7d}
+#main.terrapromessa-site .inner-hero.gold .breadcrumb span:nth-child(2),#main.terrapromessa-site .inner-hero-index span{color:#edcf7d}
+#main.terrapromessa-site .inner-hero.gold .button-light{background:#e2c16b;color:#14233b;border-color:#e2c16b}
+#main.terrapromessa-site .inner-hero.gold .button-light:hover{background:#f0d990}
+#main.terrapromessa-site .content-section{border-color:#e4d8b6}
+#main.terrapromessa-site .content-section-heading>.eyebrow{color:#9a7d36}
+#main.terrapromessa-site .content-section-heading h2{color:#102744}
+#main.terrapromessa-site .detail-card{background:#faf8f2;border-color:#e4d9bd}
+#main.terrapromessa-site .detail-rule{background:#c4a04d}
+#main.terrapromessa-site .detail-card h3{color:#173654}
+#main.terrapromessa-site .review-note{background:#fbf7ec;border-left-color:#c2a054}
+#main.terrapromessa-site .review-mark{background:#ead9a8;color:#58451b}
+#main.terrapromessa-site .review-note strong{color:#59491f}
+#main.terrapromessa-site .next-step>.eyebrow{color:#9a7d36}
+#main.terrapromessa-site .next-step h2{color:#102744}
+#main.terrapromessa-site .next-step h2 em{color:#b28e3c}
+#main.terrapromessa-site .next-links a{border-color:#e1d4b4;color:#183856}
+#main.terrapromessa-site .next-links a:hover{border-color:#c2a054;background:#fbf7ec}
+@media(max-width:1050px){.brand{width:168px}.brand img{width:146px;height:96px}.header-main{min-height:108px}}
+@media(max-width:760px){.header-main{min-height:82px}.brand{width:auto}.brand img{width:104px;height:69px}.professional-band.terrapromessa-preview{grid-template-columns:1fr}.professional-band.terrapromessa-preview .professional-note{grid-column:1;padding:16px 0 0;border-left:0;border-top:1px solid rgba(230,200,110,.45)}.orbit-two{right:0;top:23%;max-width:94px}.orbit-four{right:4%;bottom:8%}}
+
+/* News Flash visual references and certification seal context */
+.dispatch-gallery{padding:46px 0 50px;border-bottom:1px solid var(--line)}
+.dispatch-gallery .content-section-heading{max-width:790px;margin:0 0 24px}
+.dispatch-gallery .content-section-heading h2{margin:10px 0 12px;color:var(--navy);font:600 2.15rem/1.2 var(--serif);letter-spacing:-.025em}
+.dispatch-gallery .content-section-heading p{margin:0;color:#5c7082;font-size:.94rem;line-height:1.78}
+.dispatch-reference-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.dispatch-reference{margin:0;padding:8px;background:#fff;border:1px solid var(--line);box-shadow:0 9px 22px rgba(14,45,75,.08)}
+.dispatch-reference img{width:100%;height:auto;display:block}
+.dispatch-reference figcaption{padding:9px 4px 3px;color:#627588;font-size:.64rem;line-height:1.5}
+@media(max-width:760px){.dispatch-gallery{padding:30px 0 34px}.dispatch-gallery .content-section-heading h2{font-size:1.85rem}.dispatch-reference-grid{grid-template-columns:1fr}.dispatch-reference{padding:7px}}
